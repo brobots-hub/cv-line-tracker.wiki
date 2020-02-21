@@ -9,7 +9,7 @@
 - [x] camera streaming
   - [ ] `uv4l` should work after reboot (@danbst)
   - [ ] initial deploy (@danbst)
-- [ ] remote controller
+- [ ] manual remote controller
   - [ ] paint controls over video
 - [ ] test videos
   - [ ] get paper (10-12 A1 pieces)
@@ -25,7 +25,7 @@
   - [ ] should work after reboot
   - [ ] `rsync && ssh pi restart server && ssh pi tail -f /var/log/raspberry`
 - [ ] `POST /api/v1/track_line?control=on/off`
-- [ ] controller
+- [ ] automatic remote controller
   - [ ] paint controller decisions
 
 ## Phase 3
